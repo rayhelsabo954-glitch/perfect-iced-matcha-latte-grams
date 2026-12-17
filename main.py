@@ -1,5 +1,6 @@
 # Perfect Iced Matcha Latte in Grams: writes the entry text
-# (under the 500-character cap) to /output/entry.txt.
+# (469 characters, under the 500-character cap) to /output/entry.txt.
+# Ratios: 4 g matcha whisked 1:15 in 75°C water, over 160 g milk.
 # Standard library only; no network.
 import os
 
